@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jireh Wong, web design, UX and development</title>
+<meta name="description" content="Jireh Wong designs and builds websites: web design, UX, front-end development and project management. Senior front-end developer based in Saskatchewan.">
+<meta property="og:title" content="Jireh Wong, web design, UX and development">
+<meta property="og:description" content="Jireh Wong designs and builds websites: web design, UX, front-end development and project management. Senior front-end developer based in Saskatchewan.">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/zoomicon2.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2c4a8e}a:hover{color:#1d3370}
+.site{background:#f3eee3 url(images/fibre.webp) 0 0/512px 512px;color:#2b2f45;font-family:Outfit,system-ui,sans-serif;font-weight:400;font-size:17px;line-height:1.6}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.h{margin:0;font-weight:700;color:#22365f;letter-spacing:-.01em;text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.sheet{position:relative;background:#fdfaf3 url(images/fibre.webp) 0 0/512px 512px;border-radius:6px;box-shadow:0 1px 1px rgba(70,55,30,.1),5px 6px 0 -1px #e8dfcb,5px 6px 0 0 rgba(70,55,30,.08),0 14px 24px rgba(70,55,30,.1)}
+.bar{position:relative;background:#fbf8f1 url(images/fibre.webp) 0 0/512px 512px;box-shadow:0 1px 0 rgba(70,55,30,.08),0 4px 0 -1px #e8dfcb,0 8px 16px rgba(70,55,30,.08)}
+.bar-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:76px}
+.brand{font-weight:700;font-size:27px;color:#22365f;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.nav a.l{padding:0 12px;min-height:44px;display:flex;align-items:center;color:#2b2f45;font-weight:500;font-size:16px;text-decoration:none}
+.nav a.l:hover{color:#c4483c}
+.btn,.btn-blue{position:relative;isolation:isolate;border-radius:6px;color:#fff;font-weight:600;text-decoration:none;text-shadow:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:0;font-family:inherit;font-size:16px;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;box-shadow:0 2px 2px rgba(40,30,20,.24),0 0 2px rgba(40,30,20,.12)}
+.btn{--c:#467a3d}.btn-blue{--c:#2e5aa8}
+.btn::before,.btn-blue::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:url(images/fibre.webp) 0 0/512px 512px,var(--c);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.btn:hover,.btn-blue:hover{color:#fff;transform:translateY(-1px);box-shadow:0 6px 12px rgba(40,30,20,.34),0 2px 4px rgba(40,30,20,.22)}
+.btn:focus-visible::before,.btn-blue:focus-visible::before{filter:brightness(.9)}
+.btn:active,.btn-blue:active{transform:translateY(-1px);box-shadow:0 10px 22px rgba(40,30,20,.4),0 4px 8px rgba(40,30,20,.26)}
+.btn:focus-visible,.btn-blue:focus-visible,.dot:focus-visible,.nextb:focus-visible{outline:3px solid #c4a058;outline-offset:4px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding:96px 0 110px}
+.hero-copy{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.hero-copy h1{font-size:clamp(40px,5vw,58px);line-height:1.08;font-weight:700}
+.hero-copy p{margin:0;max-width:44ch}
+.hero-art{flex:1.1 1 420px;min-width:0;position:relative}
+.hero-art img.base{display:block;width:100%;height:auto}
+.stats{display:grid;grid-template-columns:1fr 1fr;text-align:center;padding:34px 24px}
+.stats>div{padding:0 clamp(20px,4vw,48px)}
+.stats>div+div{position:relative}
+.stats .divider{position:absolute;left:-1px;top:0;bottom:0;width:2px;display:flex;flex-direction:column-reverse;justify-content:space-between;pointer-events:none}
+.stats .divider i{display:block;flex:none;width:2px;height:5%;border-radius:1px;background:#c9bb9c;opacity:0}
+.stats.go .divider i{animation:dashin .01s steps(1,end) forwards}
+.stats.go .divider i:nth-child(1){animation-delay:0.20s}.stats.go .divider i:nth-child(2){animation-delay:0.36s}.stats.go .divider i:nth-child(3){animation-delay:0.52s}.stats.go .divider i:nth-child(4){animation-delay:0.68s}.stats.go .divider i:nth-child(5){animation-delay:0.84s}.stats.go .divider i:nth-child(6){animation-delay:1.00s}.stats.go .divider i:nth-child(7){animation-delay:1.16s}.stats.go .divider i:nth-child(8){animation-delay:1.32s}.stats.go .divider i:nth-child(9){animation-delay:1.48s}.stats.go .divider i:nth-child(10){animation-delay:1.64s}.stats.go .divider i:nth-child(11){animation-delay:1.80s}.stats.go .divider i:nth-child(12){animation-delay:1.96s}
+@keyframes dashin{to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.stats .divider i{opacity:1;animation:none!important}}
+.num{font-weight:700;font-size:56px;line-height:1;color:#2e5aa8}
+.stats p{margin:10px 0 0}
+.sec{padding-top:96px}
+.sec>.h{font-size:clamp(28px,3vw,34px);line-height:1.2}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:28px}
+.skill{overflow:hidden;padding:26px 22px 28px;display:flex;flex-direction:column;gap:8px;transform:rotate(-.6deg)}
+.skill:nth-child(even){transform:rotate(.5deg)}
+.skill .ico{position:relative;width:72px;height:72px;margin:0 0 6px;flex:none}
+.skill .ico img{position:absolute;inset:0;width:100%;height:100%}
+.skills .ico .obj{opacity:0}
+.skills.go .ico .obj{animation:pop .3s steps(1,end) forwards}
+.skills.go .skill:nth-child(1) .obj{animation-delay:.3s}.skills.go .skill:nth-child(2) .obj{animation-delay:.8s}.skills.go .skill:nth-child(3) .obj{animation-delay:1.3s}.skills.go .skill:nth-child(4) .obj{animation-delay:1.8s}
+@media (prefers-reduced-motion: reduce){.skills .ico .obj{opacity:1;animation:none!important}}
+.skill h3{margin:0;font-weight:600;font-size:20px;color:#2c4a8e;line-height:1.2}
+.skill p{margin:0;font-size:15.5px;line-height:1.5}
+.tool{margin:22px 0 0;text-align:center;font-size:15.5px;color:#3a4260}
+.lead{margin:12px 0 0;max-width:62ch}
+.case-sum{margin:10px 0 0;font-size:19px;color:#3a4160;max-width:70ch}
+.case{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;margin-top:32px;align-items:start}
+.facts{position:sticky;top:24px;padding:22px 22px 8px}
+.facts dl{margin:0}
+.facts dt{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4a5170}
+.facts dd{margin:4px 0 18px;font-size:15px;line-height:1.4;color:#2b2f45}
+.story{min-width:0}
+.story>h3{margin:40px 0 0;font-weight:700;font-size:21px;line-height:1.3;color:#22365f}
+.story>h3:first-child{margin-top:0}
+.story>p{margin:12px 0 0;max-width:70ch}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:14px}
+.tile{padding:20px 18px}
+.tile .tv{font-weight:700;font-size:clamp(28px,2.7vw,36px);line-height:1.05;color:#2e5aa8;white-space:nowrap}
+.tile .tv.txt{font-size:clamp(22px,2vw,26px);padding-top:6px}
+.tile p{margin:10px 0 0;font-size:15px;line-height:1.45;color:#3a4160}
+.did{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.did li{padding:18px 18px 16px;font-size:15.5px;line-height:1.5;color:#3a4160}
+.did b{display:block;margin-bottom:4px;font-size:16.5px;color:#2c4a8e}
+@media (max-width: 900px){.case{grid-template-columns:minmax(0,1fr);gap:28px}.facts{position:static;display:block}.facts dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}}
+@media (max-width: 640px){.tiles,.did{grid-template-columns:minmax(0,1fr)}}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.work2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px}
+.item img{display:block;width:100%;height:auto;aspect-ratio:900/690;object-fit:contain}
+.item h3{margin:10px 0 4px;font-weight:600;font-size:19px;color:#2c4a8e}
+.item p{margin:0;font-size:15.5px;line-height:1.5}
+#contributions .item .pic{box-sizing:border-box;padding:16px;background:#fdfaf3 url(images/fibre.webp) 0 0/512px 512px;border-radius:6px;box-shadow:0 1px 1px rgba(70,55,30,.1),5px 6px 0 -1px #e8dfcb,5px 6px 0 0 rgba(70,55,30,.08),0 14px 24px rgba(70,55,30,.1);transform:rotate(-.6deg)}
+#contributions .item h3{margin-top:18px}
+.stage{position:relative}
+.item .stage img.ab{display:block;width:100%;height:auto;aspect-ratio:900/690;object-fit:contain;padding:0;background:none;box-shadow:none;transform:none}
+#contributions .item .pic img.ab{border-radius:0}
+.item .stage img.al,.item .stage img.rib,.item .stage img.arrows{position:absolute;height:auto;aspect-ratio:auto;object-fit:fill;padding:0;background:none;box-shadow:none;border-radius:0}
+.item .stage img.arrows{left:0;top:0;width:100%;clip-path:circle(15% at 50% 50%)}
+.stage.go img.arrows{animation:fan 2.4s steps(8,end) .3s forwards}
+@keyframes fan{to{clip-path:circle(72% at 50% 50%)}}
+.stage img.al{opacity:0}
+.stage img.al.on{opacity:1}
+.stage.go img.al.on{animation:none}
+.stage.go img.al{animation-name:pop;animation-duration:.3s;animation-timing-function:steps(1,end);animation-fill-mode:forwards}
+@keyframes pop{0%{opacity:1;transform:scale(1.25) rotate(-6deg)}33%{opacity:1;transform:scale(.92) rotate(3deg)}66%{opacity:1;transform:scale(1.04) rotate(-1deg)}100%{opacity:1;transform:none}}
+.stage img.bar{transform-origin:50% 100%}
+.stage.go img.bar{animation-name:rise;animation-duration:.36s}
+@keyframes rise{0%{opacity:1;transform:scaleY(.3)}33%{opacity:1;transform:scaleY(.7)}66%{opacity:1;transform:scaleY(1.06)}100%{opacity:1;transform:none}}
+.stage img.rib{transform-origin:50% 0}
+.stage.go img.rib{animation:flutter 5s steps(1,end) .3s 1 both}
+@keyframes flutter{0%{transform:rotate(0)}6%{transform:rotate(2deg) skewX(-2deg)}12%{transform:rotate(-1.8deg) skewX(2deg)}18%{transform:rotate(1.6deg) skewX(-1.5deg)}24%{transform:rotate(-1.5deg) skewX(1.5deg)}30%{transform:rotate(1.8deg) skewX(-2deg)}36%{transform:rotate(-1.6deg) skewX(1.5deg)}42%{transform:rotate(1.4deg) skewX(-1deg)}48%{transform:rotate(-1.4deg) skewX(1deg)}54%{transform:rotate(1.2deg) skewX(-1deg)}60%{transform:rotate(-1.1deg) skewX(1deg)}66%{transform:rotate(.9deg)}72%{transform:rotate(-.8deg)}78%{transform:rotate(.6deg)}84%{transform:rotate(-.4deg)}90%{transform:rotate(.2deg)}96%,100%{transform:none}}
+@media (prefers-reduced-motion: reduce){.stage img.al{opacity:1!important;animation:none!important}.item .stage img.arrows{clip-path:none;animation:none}.stage img.rib{animation:none}}
+#contributions .work4{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+#contributions .item:nth-child(even) .pic{transform:rotate(.5deg)}
+@media (max-width: 620px){#contributions .work4{grid-template-columns:minmax(0,1fr)}}
+.center{text-align:center;display:flex;flex-direction:column;align-items:center}
+.slide{max-width:none;margin:32px 0 0}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.dots{display:flex;justify-content:center;gap:2px;margin-top:6px}
+.dot{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.dot span{width:9px;height:9px;border-radius:50%;background:#c9cdd8;transition:background .2s,transform .2s}
+.dot.on span{background:#2f58a6;transform:scale(1.15)}
+.cap{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:10px}
+.cap strong{font-weight:600;font-size:19px;color:#2c4a8e}
+.cap .tag{display:block;font-size:15.5px;color:#4a5170;font-weight:400}
+.slide-art{position:relative;overflow:hidden}
+.ovs{position:absolute;inset:0;pointer-events:none}
+.slide-art img.ov{position:absolute;display:block;height:auto;aspect-ratio:auto;object-fit:fill}
+.slide-art img.pp,.slide-art img.type,.slide-art img.stamp,.slide-art img.appear{opacity:0;animation-timing-function:steps(1,end);animation-fill-mode:forwards}
+.slide-art img.pp{animation-name:pop;animation-duration:.3s}
+.slide-art img.appear{animation-name:appear;animation-duration:.24s}
+.slide-art img.type{animation-name:type;animation-duration:.3s}
+.slide-art img.stamp{animation-name:stamp2;animation-duration:.24s}
+.slide-art img.hop{animation:hop .45s steps(1,end) both}
+.slide-art img.launch{transform-origin:50% 50%;animation:launch 2s steps(1,end) .3s both}
+.slide-art img.sweep{transform-origin:50% 50%;animation:sweep 1.6s steps(1,end) .3s both}
+.drag{position:absolute;inset:0;animation:drag 1.7s steps(1,end) .25s both}
+.slide-art img.lift{transform-origin:50% 50%;animation:lift 1.7s steps(1,end) .25s both}
+.slide-art img.away{filter:drop-shadow(2px 3px 2px rgba(15,30,70,.4));animation:away 1.7s steps(1,end) .25s both}
+.flag2{position:absolute;aspect-ratio:57/71;background:url(images/s02_flagstrip.webp) 0 0/400% 100% no-repeat;animation:wave .8s steps(4) infinite}
+@keyframes appear{0%{opacity:1;transform:scale(.9) rotate(-3deg)}50%,100%{opacity:1;transform:none}}
+@keyframes stamp2{0%{opacity:1;transform:scale(1.07) rotate(-4deg)}50%,100%{opacity:1;transform:none}}
+@keyframes type{0%{opacity:1;clip-path:inset(0 66% 0 0)}33%{opacity:1;clip-path:inset(0 33% 0 0)}66%,100%{opacity:1;clip-path:none}}
+@keyframes hop{0%{transform:none}25%{transform:translateY(-16%)}50%{transform:translateY(-26%)}75%{transform:translateY(-8%)}100%{transform:none}}
+@keyframes drag{0%{transform:translate(-2.917%,2.5%)}16%{transform:translate(-1.6%,.3%)}28%{transform:translate(-.3%,-2.1%)}40%{transform:translate(1%,-4.3%)}52%,100%{transform:translate(2.167%,-5.95%)}}
+@keyframes lift{0%{transform:none;filter:drop-shadow(4px 7px 3px rgba(15,30,70,.45))}16%{transform:scale(.97);filter:drop-shadow(4px 7px 3px rgba(15,30,70,.45))}28%{transform:scale(.93);filter:drop-shadow(4px 7px 3px rgba(15,30,70,.45))}40%{transform:scale(.88);filter:drop-shadow(4px 6px 3px rgba(15,30,70,.45))}52%{transform:scale(.82);filter:drop-shadow(3px 5px 3px rgba(15,30,70,.42))}60%,100%{transform:scale(.78);filter:drop-shadow(1px 2px 1px rgba(15,30,70,.35))}}
+@keyframes away{0%{transform:none}64%{transform:translate(10%,9%)}74%,100%{transform:translate(20%,18%)}}
+@keyframes sweep{0%{transform:rotate(-177deg)}11%{transform:rotate(-150deg)}22%{transform:rotate(-122deg)}33%{transform:rotate(-95deg)}44%{transform:rotate(-68deg)}55%{transform:rotate(-43deg)}66%{transform:rotate(-20deg)}77%{transform:rotate(5deg)}88%,100%{transform:none}}
+@keyframes launch{0%{transform:none}6%{transform:translate(-1%,1%) rotate(-2deg)}12%{transform:translate(1%,-1%) rotate(2deg)}18%{transform:translate(-1%,1%) rotate(-1deg)}24%{transform:translate(1%,0) rotate(1deg)}30%{transform:none}41%{transform:translate(6%,-6%) scale(.92)}52%{transform:translate(16%,-16%) scale(.8)}63%{transform:translate(28%,-28%) scale(.63)}74%{transform:translate(40%,-40%) scale(.45)}84%{transform:translate(50%,-50%) scale(.28)}93%{transform:translate(56%,-56%) scale(.13)}100%{transform:translate(58%,-58%) scale(.05);opacity:0}}
+@media (prefers-reduced-motion: reduce){.slide-art img.ov{opacity:1!important;animation:none!important}.flag2{animation:none}.drag{animation:none;transform:translate(2.167%,-5.95%)}.slide-art img.lift{transform:scale(.78)}.slide-art img.away{display:none}.slide-art img.launch{display:none}}
+.flag{position:absolute;left:52.083%;top:13.5%;width:8.167%;aspect-ratio:98/84;background:url(images/flag_strip.webp) 0 0/400% 100% no-repeat;animation:wave .8s steps(4) infinite}
+@keyframes wave{to{background-position:133.333% 0}}
+@media (prefers-reduced-motion: reduce){.flag{animation:none}}
+.ctrl{display:flex;align-items:center;gap:14px;margin-top:16px}
+.pp{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:#2e5aa8;color:#fdfaf3;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.pp:hover{background:#2a5196}.pp:active{transform:translateY(1px)}
+.pp svg{width:20px;height:20px;fill:currentColor}
+.pp:focus-visible{outline:3px solid #c4a058;outline-offset:3px}
+.track{flex:1;height:8px;border-radius:8px;background:#e4dccb;overflow:hidden;box-shadow:inset 0 1px 1px rgba(70,55,30,.15)}
+.fill{height:100%;background:#c4453a;border-radius:8px}
+.nextb{width:48px;height:48px;border:0;border-radius:50%;background:none;color:#c4483c;font-size:26px;cursor:pointer;flex:none}
+.nextb:hover{background:rgba(196,72,60,.08)}
+.contact{padding:110px 0 96px}
+.contact p{margin:10px 0 24px}
+.sgroup{margin:44px 0 0;font-size:22px;line-height:1.3;font-weight:700;color:#22365f}
+.sgroup:first-of-type{margin-top:28px}
+.samples{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:36px 28px;margin-top:28px}
+.samples>.sample{width:calc((100% - 56px)/3)}
+.sample{appearance:none;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;display:block;width:100%}
+.sample .frame{position:relative;padding:10px;background:#fdfaf3 url(images/fibre.webp) 0 0/512px 512px;border-radius:6px;box-shadow:0 1px 1px rgba(70,55,30,.1),4px 5px 0 -1px #e8dfcb,4px 5px 0 0 rgba(70,55,30,.08),0 12px 20px rgba(70,55,30,.1);transition:transform .2s ease,box-shadow .2s ease}
+.sample .shot{position:relative;overflow:hidden;border-radius:3px;border:1px solid #e4dccb;background:#fff}
+.sample .shot img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top center}
+.sample .shot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(rgba(253,250,243,0),rgba(253,250,243,.95));pointer-events:none}
+.sample .zoom{position:absolute;right:14px;bottom:14px;z-index:1;width:60px;height:60px;filter:drop-shadow(1px 2px 2px rgba(40,30,20,.3));transition:transform .2s ease}
+.sample:hover .zoom,.sample:focus-visible .zoom{transform:scale(1.1) rotate(-6deg)}
+.sample h4{margin:16px 0 4px;font-size:18px;line-height:1.3}
+.sample .meta{margin:0;font-size:14px;color:#4a5170}
+.sample:hover .frame{transform:translateY(-3px);box-shadow:0 1px 1px rgba(70,55,30,.1),4px 5px 0 -1px #e8dfcb,4px 5px 0 0 rgba(70,55,30,.08),0 18px 28px rgba(70,55,30,.16)}
+.sample:focus-visible{outline:none}.sample:focus-visible .frame{outline:3px solid #c4a058;outline-offset:4px}
+@media (max-width: 900px){.samples>.sample{width:calc((100% - 28px)/2)}}
+.samples2>.sample{width:calc((100% - 28px)/2)}
+.samples2{gap:40px 28px}
+@media (max-width: 560px){.samples>.sample{width:100%}}
+.lb{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:rgba(17,27,50,.92)}
+.lb-bar{flex:none;display:flex;align-items:center;gap:10px;padding:12px 16px;color:#fff;max-width:1232px;width:100%;margin:0 auto;box-sizing:border-box}
+.lb-title{flex:1;min-width:0;font-weight:600;font-size:16px;line-height:1.3}
+.lb-title span{display:block;font-weight:400;font-size:13px;opacity:.75}
+.lb-count{font-size:14px;opacity:.8;white-space:nowrap}
+.lb-btn{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;line-height:44px;text-align:center;cursor:pointer;padding:0;text-decoration:none;font-family:inherit}
+.lb-btn{display:inline-grid;place-items:center}.lb-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.lb-btn:hover{background:rgba(255,255,255,.26);color:#fff}
+.lb-btn:focus-visible{outline:3px solid #c4a058;outline-offset:2px}
+.lb-scroll{flex:1;overflow:auto;padding:4px 16px 40px;overscroll-behavior:contain}
+.lb-scroll img{display:block;width:100%;max-width:1200px;height:auto;margin:0 auto;border-radius:4px;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.45)}
+@media (max-width: 560px){.lb-bar{gap:6px;padding:10px}.lb-count{display:none}}
+.foot{margin-top:24px;color:#4a5170;text-align:center;font-size:15px;padding:26px 16px 30px}
+.pointer{animation:nudge 3.4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes puff{to{background-position:133.333% 0}}
+@keyframes nudge{0%,60%,100%{transform:translate(0,0)}72%{transform:translate(-6%,-5%)}84%{transform:translate(0,0)}}
+@media (max-width: 900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.work{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width: 620px){
+.wrap{padding:0 20px}
+.hero{padding:48px 0 72px}
+.skills,.work,.work2{grid-template-columns:minmax(0,1fr)}
+.stats{grid-template-columns:minmax(0,1fr);gap:22px}
+.stats>div+div{padding-top:22px}
+.stats .divider{left:0;right:0;top:0;bottom:auto;width:auto;height:2px;flex-direction:row}
+.stats .divider i{width:5%;height:2px}
+.sec{padding-top:72px}
+.contact{padding:80px 0 72px}
+}
+.hero-full{position:relative}
+.hero-scene{position:relative;container-type:inline-size}
+.scene-art{position:relative}
+@media (max-width: 620px){.hero-scene{overflow:hidden}.scene-art{width:150%;margin-left:-22%}}
+.hero-scene img.base{filter:drop-shadow(0 6px 8px rgba(70,55,30,.16))}
+.hero-scene img.base{display:block;width:100%;height:auto}
+.hero-h1{position:absolute;z-index:2;left:31.5%;right:34.5%;top:3%;height:18.5%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:2.9cqi;line-height:1.1;color:#fbf6ea;text-shadow:0 2px 0 rgba(8,18,50,.45),0 5px 10px rgba(0,0,0,.3)}
+.hero-intro{display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center;padding-top:44px;padding-bottom:72px}
+.hero-intro p{margin:0;max-width:56ch;font-size:18px}
+.hero-intro p.locline,.locline{font-size:15px;color:#4a5170}
+.hero-intro p.locline{margin-top:-6px}
+@media (max-width: 720px){.hero-intro{padding-top:16px}}
+.rocket{animation:bob 4.5s ease-in-out infinite}
+.steamcut{position:absolute;z-index:1;left:23.7%;top:49.9%;width:7%;aspect-ratio:340/600;pointer-events:none}
+.sf{position:absolute;inset:0;width:100%;height:100%;opacity:0;filter:drop-shadow(.15cqi .25cqi .2cqi rgba(15,25,55,.35));animation:sf 2.6s step-end infinite}
+.sf.f2{animation-delay:-1.733s}.sf.f3{animation-delay:-.867s}
+@keyframes sf{0%{opacity:1}33.333%,100%{opacity:0}}
+.rocket{filter:drop-shadow(.9cqi 1.2cqi .45cqi rgba(5,12,40,.45))}
+.wisp{transform-origin:50% 100%;animation:waft 3.2s ease-in-out infinite}
+.wisp.w2{animation-duration:3.9s;animation-delay:-1.5s}
+@keyframes waft{0%,100%{transform:rotate(-2.5deg) scaleY(1);opacity:.92}50%{transform:rotate(2.5deg) skewX(-3deg) scaleY(1.05);opacity:1}}
+.dup{position:absolute;z-index:1;left:55.43%;top:50.46%;width:10.71%;animation:dup 7s ease-in-out .8s 1 both}
+.grab{position:absolute;z-index:2;left:63.07%;top:62.44%;width:3.4%;height:auto;aspect-ratio:2/3;overflow:visible;transform-origin:7.5% 5%;filter:drop-shadow(.15cqi .3cqi .2cqi rgba(10,25,50,.35));animation:grab 7s ease-in-out .8s 1 both}
+@keyframes dup{0%,20%{left:45.16%;opacity:0;transform:none;filter:drop-shadow(0 0 0 rgba(25,50,60,0))}23%{left:45.16%;opacity:1;transform:none;filter:drop-shadow(0 0 0 rgba(25,50,60,0))}30%{left:45.16%;opacity:1;transform:translate(-1.5%,-4%) scale(1.05) rotate(-2deg);filter:drop-shadow(.6cqi 1.2cqi .8cqi rgba(25,50,60,.36));animation-timing-function:cubic-bezier(.4,0,.2,1)}66%{left:55.43%;opacity:1;transform:translate(-1.5%,-4%) scale(1.05) rotate(-2deg);filter:drop-shadow(.6cqi 1.2cqi .8cqi rgba(25,50,60,.36));animation-timing-function:cubic-bezier(.15,.6,.25,1)}84%,100%{left:55.43%;opacity:1;transform:none;filter:drop-shadow(0 0 0 rgba(25,50,60,0))}}
+@keyframes grab{0%{left:63.07%;top:62.44%;transform:scale(1)}18%{left:51.06%;top:58.72%;transform:scale(1)}22%,30%{left:51.06%;top:58.72%;transform:scale(.85);animation-timing-function:cubic-bezier(.4,0,.2,1)}66%{left:61.32%;top:58.72%;transform:scale(.85);animation-timing-function:cubic-bezier(.15,.6,.25,1)}82%{left:61.32%;top:58.72%;transform:scale(.85)}86%{left:61.32%;top:58.72%;transform:scale(1)}100%{left:63.07%;top:62.44%;transform:scale(1)}}
+@keyframes bob{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(2%,-5%) rotate(2deg)}}
+@media (max-width: 720px){.hero-scene{display:flex;flex-direction:column}.hero-h1{order:2;position:static;height:auto;padding:28px 24px 0;font-size:clamp(24px,6.6vw,32px);line-height:1.15;color:#22365f;text-shadow:0 1px 0 rgba(255,255,255,.7);background:#f3eee3}}
+@media (prefers-reduced-motion: reduce){.sf{animation:none}.sf.f1{opacity:1}.rocket,.steam,.pointer,.wisp,.dup,.grab{animation:none}}
+</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<div class="site">
+
+<section id="top" class="hero-full">
+<div class="hero-scene">
+<h1 class="h hero-h1">Websites designed, built, and brought to life.</h1>
+<div class="scene-art">
+<img class="base" src="images/hero.webp" alt="Cut-paper winter scene at night: a computer screen where a pointer copies a card and drags it into an empty spot, snowy pine trees, a lamppost, a faceted mug with a cartoon print and cut-paper steam, a keyboard and mouse, a framed photo of a laughing kid in a cape, a rocket and a full moon">
+<img class="rocket" src="images/rocket.webp" alt="" style="position: absolute; left: 16.11%; top: 11.11%; width: 13.69%">
+<div class="steamcut" aria-hidden="true"><img class="sf f1" src="images/beige1.webp" alt=""><img class="sf f2" src="images/beige2.webp" alt=""><img class="sf f3" src="images/beige3.webp" alt=""></div>
+<img class="dup" src="images/card.webp" alt="">
+<svg class="grab" viewBox="0 0 20 30" aria-hidden="true"><path d="M1.5 1.5 L1.5 23 L7 18 L10.6 26.6 L14.4 25 L10.8 16.6 L18 16.6 Z" fill="#284a8e" stroke="#284a8e" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+</div>
+</div>
+<div class="wrap hero-intro">
+<p>Hey! I'm Jireh, a senior front-end developer and web designer. I plan, design and build websites, and I keep improving them after launch with testing and data.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px">
+<a href="#work" class="btn">See my work →</a>
+<a href="https://linkedin.com/in/jirehwong" class="btn-blue">LinkedIn</a>
+</div>
+<p class="locline">Saskatoon, Canada · Open to remote work</p>
+</div>
+</section>
+
+<main class="wrap">
+
+
+<section id="about" aria-label="At a glance" class="stats sheet" data-anim="stats" style="margin-top: 8px">
+<div><div class="num">9+</div><p>years in web design, development and project management</p></div>
+<div><span class="divider" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><div class="num">15+</div><p>designers and developers hired and trained</p></div>
+</section>
+
+<section id="skills" class="sec">
+<h2 class="h">What I bring to the table</h2>
+<div class="skills" data-anim="skills">
+<article class="skill sheet">
+<div class="ico" aria-hidden="true"><img src="images/design_disc.webp" alt=""><img class="obj" src="images/design_obj.webp" alt=""></div>
+<h3>Web design</h3>
+<p>Responsive pages in Figma and Claude Design, built to match the design.</p>
+</article>
+<article class="skill sheet">
+<div class="ico" aria-hidden="true"><img src="images/uiux_disc.webp" alt=""><img class="obj" src="images/uiux_obj.webp" alt=""></div>
+<h3>UI/UX</h3>
+<p>Information architecture, wireframes, prototypes, usability testing and WCAG 2.1.</p>
+</article>
+<article class="skill sheet">
+<div class="ico" aria-hidden="true"><img src="images/dev_disc.webp" alt=""><img class="obj" src="images/dev_obj.webp" alt=""></div>
+<h3>Development</h3>
+<p>WordPress (CPT, ACF, Multisite), Payload CMS, HTML, CSS and AI-assisted work with Claude.</p>
+</article>
+<article class="skill sheet">
+<div class="ico" aria-hidden="true"><img src="images/pm_disc.webp" alt=""><img class="obj" src="images/pm_obj.webp" alt=""></div>
+<h3>Project management</h3>
+<p>Pre-design planning with stakeholders, QA protocols, launch checklists, team coordination, Jira and Confluence.</p>
+</article>
+</div>
+<p class="tool"><strong style="font-weight: 600; color: #24375f">Also in the toolbox:</strong> GA4, Google Tag Manager, Matomo, A/B testing, Semrush, Screaming Frog, SEO, Core Web Vitals</p>
+</section>
+
+<section id="work" class="sec">
+<h2 class="h">Vendasta.com rebuild</h2>
+<p class="case-sum">Moving a heavy WordPress multisite to Payload CMS, live December 2026.</p>
+<div class="case">
+<aside class="facts sheet" aria-label="Project facts"><dl>
+<dt>Role</dt><dd>QA lead, front-end dev, design</dd>
+<dt>Team</dt><dd>3 devs, 1 designer, 1 manager</dd>
+<dt>Tools</dt><dd>Figma, Payload, Claude, GitHub</dd>
+<dt>Launched</dt><dd>Dec 2026</dd>
+</dl></aside>
+<div class="story">
+<h3>Results</h3>
+<div class="tiles">
+<div class="tile sheet"><div class="tv">98</div><p>Semrush site speed score</p></div>
+<div class="tile sheet"><div class="tv">76% → 94%</div><p>Site Health, old site to post-launch (83% at launch)</p></div>
+<div class="tile sheet"><div class="tv txt">Smooth launch</div><p>Redirects, leads, demos and sign-ups all worked from hour one</p></div>
+</div>
+<h3>Why we rebuilt</h3>
+<p>The old site ran on WordPress and Divi. Years of plugins and custom code made it slow and hard to change, and the custom site we wanted didn't fit WordPress. We rebuilt it on Payload CMS, using AI to help with development.</p>
+<h3>What I did</h3>
+<ul class="did">
+<li class="sheet"><b>QA process</b>Set it up and tested layouts, templates, blocks, forms and lead tracking before and after launch</li>
+<li class="sheet"><b>High-traffic pages</b>Designed and built partner pricing, success stories and the request-a-demo hub (<a href="#samples">examples below</a>)</li>
+<li class="sheet"><b>Payload blocks</b>Updated page designs and blocks as the build came together</li>
+<li class="sheet"><b>Figma library</b>Reusable cards, buttons, filters and sections</li>
+<li class="sheet"><b>User flows</b>Mapped how people move from the homepage to the rest of the site</li>
+<li class="sheet"><b>Code reviews</b>Submitted pull requests on GitHub, and reviewed, approved and merged teammates' changes</li>
+</ul>
+</div>
+</div>
+</section>
+
+
+<section id="samples" class="sec">
+<h2 class="h">Work samples</h2>
+<p class="lead">Real designs from recent projects. Select one to see the full file.</p>
+<h3 class="sgroup">Page design and builds</h3>
+<div class="samples samples2">
+<button type="button" class="sample" data-w="0" aria-label="View full design: Partner pricing page"><div class="frame"><div class="shot"><img loading="lazy" decoding="async" src="images/partner_thumb.webp" alt="Full-page design of Vendasta&#x27;s wholesale partner pricing page: four plan cards, a testimonial, a plan comparison table, FAQs and footer"></div><img class="zoom" src="images/zoomicon2.webp" alt="" aria-hidden="true"></div><h4>Partner pricing page</h4><p class="meta">Vendasta · Page design in Figma · Build</p></button>
+<button type="button" class="sample" data-w="1" aria-label="View full design: Customer stories template"><div class="frame"><div class="shot"><img loading="lazy" decoding="async" src="images/stories_thumb.webp" alt="Full-page design of Vendasta&#x27;s success stories page: featured story, filter pills, local business story cards, partner story cards and a call to action"></div><img class="zoom" src="images/zoomicon2.webp" alt="" aria-hidden="true"></div><h4>Customer stories template</h4><p class="meta">Vendasta · Page design in Figma · Build</p></button>
+<button type="button" class="sample" data-w="2" aria-label="View full design: SMB pricing page"><div class="frame"><div class="shot"><img loading="lazy" decoding="async" src="images/smb2_thumb.webp" alt="Full-page design of Vendasta&#x27;s small business pricing page: three plan cards, plan comparison, value section, setup timeline, testimonials and FAQs"></div><img class="zoom" src="images/zoomicon2.webp" alt="" aria-hidden="true"></div><h4>SMB pricing page</h4><p class="meta">Vendasta · Page design in Figma · Build</p></button>
+<button type="button" class="sample" data-w="3" aria-label="View full design: CMD Bible Quizzing"><div class="frame"><div class="shot"><img loading="lazy" decoding="async" src="images/cmd3_thumb.webp" alt="Full homepage of the CMD Bible Quizzing website: logo and navigation, a blue photo banner, Stay up to date links, a photo gallery, a resources grid, Why Bible quizzing, a scripture quote and footer"></div><img class="zoom" src="images/zoomicon2.webp" alt="" aria-hidden="true"></div><h4>CMD Bible Quizzing</h4><p class="meta">Logo and website design and build in WordPress/Divi</p></button>
+</div>
+<h3 class="sgroup">Planning</h3>
+<div class="samples">
+<button type="button" class="sample" data-w="4" aria-label="View full design: Homepage user flow"><div class="frame"><div class="shot"><img loading="lazy" decoding="async" src="images/ia_thumb.webp" alt="Flow diagram mapping each homepage section, from the nav and hero to the closing call to action, to the page it sends visitors to, with trial signup and talk-to-sales paths highlighted"></div><img class="zoom" src="images/zoomicon2.webp" alt="" aria-hidden="true"></div><h4>Homepage user flow</h4><p class="meta">Vendasta · Information architecture</p></button>
+<button type="button" class="sample" data-w="5" aria-label="View full design: Homepage wireframe"><div class="frame"><div class="shot"><img loading="lazy" decoding="async" src="images/wire2_thumb.webp" alt="Full-page grey-box wireframe of a homepage: navigation, hero with video, stats and G2 badges, problem cards, a platform demo by business type, how it works, integrations, owner stories, closing call to action and footer"></div><img class="zoom" src="images/zoomicon2.webp" alt="" aria-hidden="true"></div><h4>Homepage wireframe</h4><p class="meta">Vendasta · Page wireframe</p></button>
+<button type="button" class="sample" data-w="6" aria-label="View full design: Component library: cards and elements"><div class="frame"><div class="shot"><img loading="lazy" decoding="async" src="images/cards2_thumb.webp" alt="Figma artboards of reusable components: story, partner and content library cards, pricing cards, calls to action, filter pills, review stats, and sections such as a partner block, tabs, FAQs, a prefooter and footer"></div><img class="zoom" src="images/zoomicon2.webp" alt="" aria-hidden="true"></div><h4>Component library: cards and elements</h4><p class="meta">Vendasta · Figma components</p></button>
+</div>
+</section>
+
+<section id="contributions" class="sec">
+<h2 class="h">Some of my contributions</h2><div class="work work4">
+<article class="item">
+<div class="pic"><div class="stage" data-anim="ia"><img class="ab" loading="lazy" decoding="async" src="images/ia_base.webp" alt="Cut-paper diagram of a central hub linking out to four pages with dashed paths"><img class="arrows" src="images/ia_arrows.webp" alt=""></div></div>
+<h3>Information architecture</h3>
+<p>Homepage and pricing page paths to trial signup and sales.</p>
+</article>
+<article class="item">
+<div class="pic"><div class="stage" data-anim="comp"><img class="ab" loading="lazy" decoding="async" src="images/comp_base.webp" alt="Cut-paper profile cards, buttons, a star rating and a toggle"><img class="al on" src="images/comp_0.webp" alt="" style="left: 9.417%; top: 73.261%; width: 9.0%; animation-delay: 0.00s"><img class="al" src="images/comp_1.webp" alt="" style="left: 19.417%; top: 73.261%; width: 9.0%; animation-delay: 0.50s"><img class="al" src="images/comp_2.webp" alt="" style="left: 29.5%; top: 73.261%; width: 9.0%; animation-delay: 1.00s"><img class="al" src="images/comp_3.webp" alt="" style="left: 39.5%; top: 73.261%; width: 8.917%; animation-delay: 1.50s"><img class="al" src="images/comp_4.webp" alt="" style="left: 49.5%; top: 73.152%; width: 9.083%; animation-delay: 2.00s"></div></div>
+<h3>Component library</h3>
+<p>Reusable cards, calls to action, filters and sections in Figma.</p>
+</article>
+<article class="item">
+<div class="pic"><div class="stage" data-anim="price"><img class="ab" loading="lazy" decoding="async" src="images/price_base.webp" alt="Cut-paper pricing page with four plan cards, the middle one highlighted"><img class="al" src="images/price_0.webp" alt="" style="left: 31.0%; top: 56.304%; width: 3.833%; animation-delay: 0.40s"><img class="al" src="images/price_1.webp" alt="" style="left: 31.0%; top: 62.717%; width: 3.75%; animation-delay: 0.90s"><img class="al" src="images/price_2.webp" alt="" style="left: 31.0%; top: 69.022%; width: 3.833%; animation-delay: 1.40s"><img class="al" src="images/price_3.webp" alt="" style="left: 31.0%; top: 75.435%; width: 3.917%; animation-delay: 1.90s"></div></div>
+<h3>Page design &amp; build</h3>
+<p>Designed and built layouts for key pages, including the partner pricing page, in Figma and Payload.</p>
+</article>
+<article class="item">
+<div class="pic"><div class="stage" data-anim="qa"><img class="ab" loading="lazy" decoding="async" src="images/qa_base.webp" alt="Cut-paper QA scene: a checklist on a clipboard, an approval badge, a magnifying glass, and a form with a confirm button"><img class="al" src="images/qa_0.webp" alt="" style="left: 14.417%; top: 38.804%; width: 5.25%; animation-delay: 0.40s"><img class="al" src="images/qa_1.webp" alt="" style="left: 14.417%; top: 47.935%; width: 5.25%; animation-delay: 0.90s"><img class="al" src="images/qa_2.webp" alt="" style="left: 14.417%; top: 57.065%; width: 5.25%; animation-delay: 1.40s"><img class="al" src="images/qa_3.webp" alt="" style="left: 14.417%; top: 66.196%; width: 5.25%; animation-delay: 1.90s"><img class="al" src="images/qa_4.webp" alt="" style="left: 39.167%; top: 66.196%; width: 8.25%; animation-delay: 2.40s"><img class="al" src="images/qa_5.webp" alt="" style="left: 80.667%; top: 72.5%; width: 3.917%; animation-delay: 2.90s"></div></div>
+<h3>QA</h3>
+<p>Led the QA process and updated templates, pages and blocks. Tested forms, lead tracking and more before and after launch.</p>
+</article>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="more-h">
+<div>
+<h2 id="more-h" class="h" style="font-size: clamp(28px, 3vw, 34px); line-height: 1.2; text-align: center">More projects</h2>
+<div class="work work2" style="max-width: none; gap: 40px">
+<article class="item">
+<div class="stage" data-anim="dash"><img class="ab" loading="lazy" decoding="async" src="images/dash_base.webp" alt="Cut-paper dashboard with a sidebar, summary cards and a bar chart"><img class="al bar" src="images/dash_0.webp" alt="" style="left: 35.833%; top: 67.174%; width: 8.75%; animation-delay: 0.30s"><img class="al bar" src="images/dash_1.webp" alt="" style="left: 45.583%; top: 58.261%; width: 9.5%; animation-delay: 0.80s"><img class="al bar" src="images/dash_2.webp" alt="" style="left: 55.75%; top: 61.957%; width: 9.333%; animation-delay: 1.30s"><img class="al bar" src="images/dash_3.webp" alt="" style="left: 65.583%; top: 51.196%; width: 9.5%; animation-delay: 1.80s"><img class="al bar" src="images/dash_4.webp" alt="" style="left: 75.75%; top: 43.37%; width: 9.667%; animation-delay: 2.30s"></div>
+<h3 style="text-align: center">Broadly website platform</h3>
+<p style="text-align: center">Led content and QA on a custom Payload and Claude platform, with custom content blocks and interactive dashboards.</p>
+</article>
+<article class="item">
+<div class="stage" data-anim="quiz"><img class="ab" loading="lazy" decoding="async" src="images/quiz_base.webp" alt="Cut-paper open book with a red ribbon bookmark and a red quiz buzzer"><img class="rib" src="images/rib.webp" alt="" style="left: 50.167%; top: 30.326%; width: 14.25%"></div>
+<h3 style="text-align: center">CMD Bible Quizzing</h3>
+<p style="text-align: center">Logo and website design and build in WordPress/Divi</p><a href="https://cmdbiblequizzing.org" style="display: block; width: fit-content; margin: 2px auto 0; line-height: 44px; min-height: 44px; font-weight: 600">Visit the site</a>
+</article>
+</div>
+</div>
+</section>
+
+<section id="process" class="sec">
+<div class="center">
+<h2 class="h" style="font-size: clamp(28px, 3vw, 34px); line-height: 1.2">How I approach a project</h2>
+<p class="lead" style="max-width: 60ch">Every project is a little different, but most follow a similar path. I like to start by understanding what we're trying to accomplish, get the structure and experience right, and work through the details with the people involved. From there, it's about building, testing, and making things better along the way.</p>
+</div>
+<div class="slide" data-anim="slide">
+<div class="slide-art"><img id="slide-img" src="images/step01.webp" alt="Step 01: a cut-paper scene of a glowing lightbulb, a target with an arrow in the bullseye and a red flag, speech bubbles, checklists and blocks reading GOALS and WHY"><div id="slide-ov"></div><template data-step="01"><div class="flag" aria-hidden="true"></div></template><template data-step="02"><div class="ovs" aria-hidden="true"><div class="flag2" style="left:58.0%;top:17.0%;width:4.75%"></div><img class="ov hop" src="images/s02_u0.webp" alt="" style="left:23.833%;top:38.625%;width:6.083%;animation-delay:0.3s"><img class="ov hop" src="images/s02_u1.webp" alt="" style="left:47.0%;top:12.375%;width:6.083%;animation-delay:0.65s"><img class="ov hop" src="images/s02_u2.webp" alt="" style="left:69.167%;top:35.75%;width:6.083%;animation-delay:1.0s"></div></template><template data-step="03"><div class="ovs" aria-hidden="true"><div class="drag"><img class="ov lift" src="images/s03b_card.webp" alt="" style="left:58.917%;top:42.625%;width:10.833%"><img class="ov away" src="images/s03b_ptr.webp" alt="" style="left:66.333%;top:47.5%;width:6.167%"></div></div></template><template data-step="04"><div class="ovs" aria-hidden="true"><img class="ov appear" src="images/s04_b1.webp" alt="" style="left:10.917%;top:28.375%;width:14.083%;animation-delay:0.2s"><img class="ov appear" src="images/s04_b2.webp" alt="" style="left:20.167%;top:37.375%;width:10.25%;animation-delay:0.45s"><img class="ov appear" src="images/s04_b5.webp" alt="" style="left:46.25%;top:35.5%;width:13.5%;animation-delay:0.7s"><img class="ov appear" src="images/s04_b6.webp" alt="" style="left:46.417%;top:49.875%;width:12.917%;animation-delay:0.95s"><img class="ov appear" src="images/s04_b3.webp" alt="" style="left:10.083%;top:59.25%;width:17.0%;animation-delay:1.2s"><img class="ov appear" src="images/s04_b4.webp" alt="" style="left:21.083%;top:70.0%;width:13.083%;animation-delay:1.45s"><img class="ov stamp" src="images/s04_badge.webp" alt="" style="left:72.25%;top:13.625%;width:19.75%;animation-delay:1.85s"><img class="ov type" src="images/s04_g0.webp" alt="" style="left:76.917%;top:62.875%;width:3.167%;animation-delay:2.25s"><img class="ov type" src="images/s04_g1.webp" alt="" style="left:76.5%;top:68.375%;width:3.083%;animation-delay:2.5s"><img class="ov type" src="images/s04_g2.webp" alt="" style="left:76.167%;top:74.125%;width:2.917%;animation-delay:2.75s"></div></template><template data-step="05"><div class="ovs" aria-hidden="true"><img class="ov type" src="images/s05n_l0.webp" alt="" style="left:48.0%;top:47.5%;width:3.083%;animation-delay:0.3s"><img class="ov type" src="images/s05n_l1.webp" alt="" style="left:49.083%;top:49.125%;width:6.75%;animation-delay:0.47s"><img class="ov type" src="images/s05n_l2.webp" alt="" style="left:49.167%;top:50.875%;width:4.917%;animation-delay:0.64s"><img class="ov type" src="images/s05n_l3.webp" alt="" style="left:49.167%;top:52.5%;width:12.25%;animation-delay:0.81s"><img class="ov type" src="images/s05n_l4.webp" alt="" style="left:49.25%;top:54.125%;width:8.333%;animation-delay:0.98s"><img class="ov type" src="images/s05n_l5.webp" alt="" style="left:48.0%;top:55.75%;width:2.833%;animation-delay:1.15s"><img class="ov type" src="images/s05n_l6.webp" alt="" style="left:48.0%;top:57.5%;width:3.25%;animation-delay:1.32s"><img class="ov type" src="images/s05n_l7.webp" alt="" style="left:49.25%;top:59.25%;width:10.167%;animation-delay:1.49s"><img class="ov type" src="images/s05n_l8.webp" alt="" style="left:49.25%;top:60.875%;width:7.5%;animation-delay:1.66s"><img class="ov type" src="images/s05n_l9.webp" alt="" style="left:48.0%;top:62.5%;width:3.0%;animation-delay:1.83s"></div></template><template data-step="06"><div class="ovs" aria-hidden="true"><img class="ov sweep" src="images/s06n_needle.webp" alt="" style="left:26.083%;top:22.0%;width:20.833%"><img class="ov still" src="images/s06n_cap.webp" alt="" style="left:35.5%;top:36.125%;width:2.083%"></div></template><template data-step="07"><div class="ovs" aria-hidden="true"><img class="ov launch" src="images/s07n_rocket.webp" alt="" style="left:48.167%;top:10.5%;width:16.0%"></div></template></div>
+<div class="ctrl">
+<button type="button" class="pp" id="pp" aria-label="Pause slideshow"><span class="ic-pause"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="3.6" height="14" rx="1.2"></rect><rect x="13.9" y="5" width="3.6" height="14" rx="1.2"></rect></svg></span><span class="ic-play" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.2-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"></path></svg></span></button>
+<div class="track" aria-hidden="true"><div class="fill" id="fill" style="width: 0%"></div></div>
+</div>
+<div class="dots" role="group" aria-label="Choose a step">
+<button type="button" class="dot on" data-k="0" aria-label="Step 01: Understand the goals" aria-pressed="true"><span></span></button>
+<button type="button" class="dot " data-k="1" aria-label="Step 02: Plan the experience" aria-pressed="false"><span></span></button>
+<button type="button" class="dot " data-k="2" aria-label="Step 03: Design the interface" aria-pressed="false"><span></span></button>
+<button type="button" class="dot " data-k="3" aria-label="Step 04: Share, review, and refine" aria-pressed="false"><span></span></button>
+<button type="button" class="dot " data-k="4" aria-label="Step 05: Build it" aria-pressed="false"><span></span></button>
+<button type="button" class="dot " data-k="5" aria-label="Step 06: Test and measure" aria-pressed="false"><span></span></button>
+<button type="button" class="dot " data-k="6" aria-label="Step 07: Keep improving" aria-pressed="false"><span></span></button>
+</div>
+<div class="cap" id="cap" aria-live="off">
+<p style="margin: 0"><strong><span id="cap-t">01 — Understand the goals</span></strong><span class="tag" id="cap-tag">Start with the why.</span></p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact center">
+<h2 class="h" style="font-size: clamp(30px, 3.4vw, 38px); line-height: 1.2">Say <i>hey</i></h2>
+<p class="locline" style="margin:10px 0 26px">Open to remote and hybrid roles. Based near Saskatoon, Canada (Central Time).</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px">
+<a href="mailto:jirehcwong@gmail.com?subject=Introductory%20call" class="btn">Email me</a>
+<a href="https://linkedin.com/in/jirehwong" class="btn-blue">LinkedIn</a>
+</div>
+</section>
+</main>
+
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="">
+<div class="lb-bar">
+<div class="lb-title"><span id="lb-t" style="display:inline;font-size:inherit;font-weight:inherit;opacity:1"></span><span id="lb-m"></span></div>
+<span class="lb-count" id="lb-c"></span>
+<button type="button" class="lb-btn" id="lb-prev" aria-label="Previous design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<button type="button" class="lb-btn" id="lb-next" aria-label="Next design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+<button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<div class="lb-scroll" id="lb-scroll"><img id="lb-img" src="" alt=""></div>
+</div>
+
+<footer class="foot">© 2026 Jireh Wong</footer>
+</div>
+<script>
+(function () {
+  var STEPS = [{"n": "01", "title": "Understand the goals", "tag": "Start with the why.", "img": "images/step01.webp", "alt": "Step 01: a cut-paper scene of a glowing lightbulb, a target with an arrow in the bullseye and a red flag, speech bubbles, checklists and blocks reading GOALS and WHY"}, {"n": "02", "title": "Plan the experience", "tag": "Figure out where we're going before deciding how it looks.", "img": "images/s02_base.webp", "alt": "Step 02: a cut-paper scene of a wireframe on an easel, with a winding user path linking page cards, a drafting table and rolled plans"}, {"n": "03", "title": "Design the interface", "tag": "Turn the plan into something people can use.", "img": "images/s03b_base.webp", "alt": "Step 03: a cut-paper scene of a design tool on a monitor, with a pointer placing a card, floating interface pieces, a phone, a palette and pencils"}, {"n": "04", "title": "Share, review, and refine", "tag": "Get feedback before moving too far ahead.", "img": "images/s04n_base.webp", "alt": "Step 04: a cut-paper scene of a design on an easel with comment bubbles, a REVIEW OK badge and a checklist being ticked off"}, {"n": "05", "title": "Build it", "tag": "Bring the designs into the real world.", "img": "images/s05n_base.webp", "alt": "Step 05: a cut-paper scene of a laptop showing code, with a crane lifting a page into place, scaffolding, code blocks and tools"}, {"n": "06", "title": "Test and measure", "tag": "Make sure everything works as intended.", "img": "images/s06n_base.webp", "alt": "Step 06: a cut-paper scene of a speed gauge, a magnifying glass over a page, checklists, a bar chart and an analytics dashboard"}, {"n": "07", "title": "Keep improving", "tag": "Launch isn't the end of the process.", "img": "images/s07n_base.webp", "alt": "Step 07: a cut-paper scene of a rocket lifting off a looping upward arrow, with a workbench, a refresh cycle and a checklist"}];
+  var WORKS = [{"title": "Partner pricing page", "meta": "Vendasta · Page design in Figma · Build", "full": "images/partner_full.webp", "alt": "Full-page design of Vendasta's wholesale partner pricing page: four plan cards, a testimonial, a plan comparison table, FAQs and footer"}, {"title": "Customer stories template", "meta": "Vendasta · Page design in Figma · Build", "full": "images/stories_full.webp", "alt": "Full-page design of Vendasta's success stories page: featured story, filter pills, local business story cards, partner story cards and a call to action"}, {"title": "SMB pricing page", "meta": "Vendasta · Page design in Figma · Build", "full": "images/smb2_full.webp", "alt": "Full-page design of Vendasta's small business pricing page: three plan cards, plan comparison, value section, setup timeline, testimonials and FAQs"}, {"title": "CMD Bible Quizzing", "meta": "Logo and website design and build in WordPress/Divi", "full": "images/cmd3_full.webp", "alt": "Full homepage of the CMD Bible Quizzing website: logo and navigation, a blue photo banner, Stay up to date links, a photo gallery, a resources grid, Why Bible quizzing, a scripture quote and footer"}, {"title": "Homepage user flow", "meta": "Vendasta · Information architecture", "full": "images/ia_full.webp", "alt": "Flow diagram mapping each homepage section, from the nav and hero to the closing call to action, to the page it sends visitors to, with trial signup and talk-to-sales paths highlighted"}, {"title": "Homepage wireframe", "meta": "Vendasta · Page wireframe", "full": "images/wire2_full.webp", "alt": "Full-page grey-box wireframe of a homepage: navigation, hero with video, stats and G2 badges, problem cards, a platform demo by business type, how it works, integrations, owner stories, closing call to action and footer"}, {"title": "Component library: cards and elements", "meta": "Vendasta · Figma components", "full": "images/cards2_full.webp", "alt": "Figma artboards of reusable components: story, partner and content library cards, pricing cards, calls to action, filter pills, review stats, and sections such as a partner block, tabs, FAQs, a prefooter and footer"}];
+  var reduce = false;
+  try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+
+  /* Scroll-in animations: add "go" once an element is 40% visible */
+  var slideSeen = false;
+  var els = document.querySelectorAll('[data-anim]');
+  function mark(el) {
+    if (el.getAttribute('data-anim') === 'slide') { slideSeen = true; return; }
+    el.classList.add('go');
+  }
+  if (!('IntersectionObserver' in window)) { els.forEach(mark); }
+  else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); mark(e.target); } });
+    }, { threshold: 0.4 });
+    els.forEach(function (el) { io.observe(el); });
+  }
+
+  /* Process slider */
+  var DUR = 4500, i = 0, t = 0, playing = !reduce, last = Date.now();
+  var img = document.getElementById('slide-img'), ovBox = document.getElementById('slide-ov');
+  var fill = document.getElementById('fill'), pp = document.getElementById('pp');
+  var cap = document.getElementById('cap'), capT = document.getElementById('cap-t'), capTag = document.getElementById('cap-tag');
+  var dots = document.querySelectorAll('.dot[data-k]');
+  var tpls = {};
+  document.querySelectorAll('template[data-step]').forEach(function (tp) { tpls[tp.getAttribute('data-step')] = tp; });
+  STEPS.forEach(function (s) { var p = new Image(); p.src = s.img; });
+  function show(k) {
+    i = (k + STEPS.length) % STEPS.length; t = 0;
+    var s = STEPS[i];
+    img.src = s.img; img.alt = s.alt;
+    capT.textContent = s.n + ' \u2014 ' + s.title; capTag.textContent = s.tag;
+    ovBox.innerHTML = '';
+    if (tpls[s.n]) ovBox.appendChild(tpls[s.n].content.cloneNode(true));
+    dots.forEach(function (d, j) { d.classList.toggle('on', j === i); d.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+    paint();
+  }
+  function paint() {
+    fill.style.width = (Math.min(7, Math.floor((t / DUR) * 7 + 0.15)) / 7 * 100).toFixed(1) + '%';
+  }
+  function setPlaying(v) {
+    playing = v; last = Date.now();
+    pp.querySelector('.ic-pause').hidden = !v; pp.querySelector('.ic-play').hidden = v;
+    pp.setAttribute('aria-label', v ? 'Pause slideshow' : 'Play slideshow');
+    cap.setAttribute('aria-live', v ? 'off' : 'polite');
+  }
+  pp.addEventListener('click', function () { setPlaying(!playing); });
+  dots.forEach(function (d) { d.addEventListener('click', function () { show(+d.getAttribute('data-k')); }); });
+  setInterval(function () {
+    var now = Date.now(), dt = now - last; last = now;
+    if (!playing || !slideSeen || document.hidden) return;
+    t += dt;
+    if (t >= DUR) show(i + 1); else paint();
+  }, 60);
+  setPlaying(playing);
+  show(0);
+
+  /* Work samples lightbox */
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lb-img'), lbScroll = document.getElementById('lb-scroll');
+  var cur = -1, ret = null;
+  function lbSet(k) {
+    var open = k >= 0, was = cur;
+    if (open) {
+      cur = ((k % WORKS.length) + WORKS.length) % WORKS.length;
+      var w = WORKS[cur];
+      if (was < 0) ret = document.activeElement;
+      document.getElementById('lb-t').textContent = w.title;
+      document.getElementById('lb-m').textContent = w.meta;
+      document.getElementById('lb-c').textContent = (cur + 1) + ' / ' + WORKS.length;
+      lb.setAttribute('aria-label', w.title);
+      lbImg.src = w.full; lbImg.alt = w.alt;
+      lb.hidden = false; document.body.style.overflow = 'hidden'; lbScroll.scrollTop = 0;
+      if (was < 0) document.getElementById('lb-close').focus();
+    } else {
+      cur = -1; lb.hidden = true; document.body.style.overflow = '';
+      if (ret && ret.focus) ret.focus(); ret = null;
+    }
+  }
+  document.querySelectorAll('.sample[data-w]').forEach(function (b) {
+    b.addEventListener('click', function () { lbSet(+b.getAttribute('data-w')); });
+  });
+  document.getElementById('lb-prev').addEventListener('click', function () { lbSet(cur - 1); });
+  document.getElementById('lb-next').addEventListener('click', function () { lbSet(cur + 1); });
+  document.getElementById('lb-close').addEventListener('click', function () { lbSet(-1); });
+  lbScroll.addEventListener('click', function (e) { if (e.target === lbScroll) lbSet(-1); });
+  document.addEventListener('keydown', function (e) {
+    if (cur < 0) return;
+    if (e.key === 'Escape') { e.preventDefault(); lbSet(-1); }
+    else if (e.key === 'ArrowRight') lbSet(cur + 1);
+    else if (e.key === 'ArrowLeft') lbSet(cur - 1);
+    else if (e.key === 'Tab') {
+      var f = lb.querySelectorAll('button'); if (!f.length) return;
+      var a = f[0], z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+      else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+    }
+  });
+})();
+
+</script>
+</body>
+</html>
