@@ -67,8 +67,7 @@ a{color:#2c4a8e}a:hover{color:#1d3370}
 .sec{padding-top:96px}
 .sec>.h{font-size:clamp(28px,3vw,34px);line-height:1.2}
 .skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:28px}
-.skill{overflow:hidden;padding:26px 22px 28px;display:flex;flex-direction:column;gap:8px;transform:rotate(-.6deg)}
-.skill:nth-child(even){transform:rotate(.5deg)}
+.skill{overflow:hidden;padding:26px 22px 28px;display:flex;flex-direction:column;gap:8px}
 .skill .ico{position:relative;width:72px;height:72px;margin:0 0 6px;flex:none}
 .skill .ico img{position:absolute;inset:0;width:100%;height:100%}
 .skills .ico .obj{opacity:0}
@@ -120,13 +119,13 @@ a{color:#2c4a8e}a:hover{color:#1d3370}
 @keyframes pop{0%{opacity:1;transform:scale(1.25) rotate(-6deg)}33%{opacity:1;transform:scale(.92) rotate(3deg)}66%{opacity:1;transform:scale(1.04) rotate(-1deg)}100%{opacity:1;transform:none}}
 .stage img.bar{transform-origin:50% 100%}
 .stage.go img.bar{animation-name:rise;animation-duration:.36s}
+.stage.go img.type{animation-name:type;animation-duration:.45s}
 @keyframes rise{0%{opacity:1;transform:scaleY(.3)}33%{opacity:1;transform:scaleY(.7)}66%{opacity:1;transform:scaleY(1.06)}100%{opacity:1;transform:none}}
 .stage img.rib{transform-origin:50% 0}
 .stage.go img.rib{animation:flutter 5s steps(1,end) .3s 1 both}
 @keyframes flutter{0%{transform:rotate(0)}6%{transform:rotate(2deg) skewX(-2deg)}12%{transform:rotate(-1.8deg) skewX(2deg)}18%{transform:rotate(1.6deg) skewX(-1.5deg)}24%{transform:rotate(-1.5deg) skewX(1.5deg)}30%{transform:rotate(1.8deg) skewX(-2deg)}36%{transform:rotate(-1.6deg) skewX(1.5deg)}42%{transform:rotate(1.4deg) skewX(-1deg)}48%{transform:rotate(-1.4deg) skewX(1deg)}54%{transform:rotate(1.2deg) skewX(-1deg)}60%{transform:rotate(-1.1deg) skewX(1deg)}66%{transform:rotate(.9deg)}72%{transform:rotate(-.8deg)}78%{transform:rotate(.6deg)}84%{transform:rotate(-.4deg)}90%{transform:rotate(.2deg)}96%,100%{transform:none}}
 @media (prefers-reduced-motion: reduce){.stage img.al{opacity:1!important;animation:none!important}.item .stage img.arrows{clip-path:none;animation:none}.stage img.rib{animation:none}}
 .work.did-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 28px;margin-top:14px}
-.did-cards + .did{margin-top:28px}
 @media (max-width: 620px){.work.did-cards{grid-template-columns:minmax(0,1fr)}}
 .center{text-align:center;display:flex;flex-direction:column;align-items:center}
 .slide{max-width:none;margin:32px 0 0}
@@ -269,7 +268,7 @@ a{color:#2c4a8e}a:hover{color:#1d3370}
 <h1 class="h hero-h1">Websites designed, built, and brought to life.</h1>
 <div class="scene-art">
 <img class="base" src="images/hero.e9ec9817.webp" alt="Cut-paper winter scene at night: a computer screen where a pointer copies a card and drags it into an empty spot, snowy pine trees, a lamppost, a faceted mug with a cartoon print and cut-paper steam, a keyboard and mouse, a framed photo of a laughing kid in a cape, a rocket and a full moon" width="2688" height="1530" srcset="images/hero-1280w.ea2eecc4.webp 1280w, images/hero-1600w.8579897f.webp 1600w, images/hero-2000w.99753e93.webp 2000w, images/hero.e9ec9817.webp 2688w" sizes="(max-width: 700px) 157.5vw, (max-width: 1100px) 105.0vw, 105.0vw" fetchpriority="high">
-<img class="rocket" src="images/rocket.4477fc8e.webp" alt="" style="position: absolute; left: 16.11%; top: 11.11%; width: 13.69%" width="368" height="421" srcset="images/rocket-160w.bce55208.webp 160w, images/rocket-240w.d851bc06.webp 240w, images/rocket.4477fc8e.webp 368w" sizes="(max-width: 700px) 21.6vw, (max-width: 1100px) 14.4vw, 14.4vw" decoding="async">
+<img class="rocket" src="images/rocket.4477fc8e.webp" alt="" style="position: absolute; left: 16.11%; top: 11.11%; width: 13.69%" width="368" height="421" srcset="images/rocket-160w.bce55208.webp 160w, images/rocket-240w.d851bc06.webp 240w, images/rocket.4477fc8e.webp 368w" sizes="(max-width: 700px) 21.7vw, (max-width: 1100px) 14.4vw, 14.4vw" decoding="async">
 <div class="steamcut" aria-hidden="true"><img class="sf f1" src="images/beige1.7a42b218.webp" alt="" width="340" height="600" srcset="images/beige1-160w.b576f3b0.webp 160w, images/beige1-240w.2b1d39d6.webp 240w, images/beige1.7a42b218.webp 340w" sizes="(max-width: 700px) 11.0vw, (max-width: 1100px) 7.4vw, 7.3vw" decoding="async"><img class="sf f2" src="images/beige2.46739f14.webp" alt="" width="340" height="600" srcset="images/beige2-160w.77c2f641.webp 160w, images/beige2-240w.2a7b82b2.webp 240w, images/beige2.46739f14.webp 340w" sizes="(max-width: 700px) 11.0vw, (max-width: 1100px) 7.4vw, 7.3vw" decoding="async"><img class="sf f3" src="images/beige3.b3fca012.webp" alt="" width="340" height="600" srcset="images/beige3-160w.96585029.webp 160w, images/beige3-240w.db281a1b.webp 240w, images/beige3.b3fca012.webp 340w" sizes="(max-width: 700px) 11.0vw, (max-width: 1100px) 7.4vw, 7.3vw" decoding="async"></div>
 <img class="dup" src="images/card.7b2f102f.webp" alt="" width="288" height="260" decoding="async">
 <svg class="grab" viewBox="0 0 20 30" aria-hidden="true"><path d="M1.5 1.5 L1.5 23 L7 18 L10.6 26.6 L14.4 25 L10.8 16.6 L18 16.6 Z" fill="#284a8e" stroke="#284a8e" stroke-width="1.6" stroke-linejoin="round"></path></svg>
@@ -360,11 +359,17 @@ a{color:#2c4a8e}a:hover{color:#1d3370}
 <h4>QA process</h4>
 <p>Set up and led QA. Tested layouts, templates, blocks, forms and lead tracking before and after launch.</p>
 </article>
+<article class="item">
+<div class="pic"><div class="stage" data-anim="blocks"><img class="ab" loading="lazy" decoding="async" src="images/blocks_base.a853ea9d.webp" alt="Cut-paper page layouts assembled from blocks: a picture, a feature card, a profile row with checkmarks, and a bar chart" width="1200" height="920" srcset="images/blocks_base-640w.42ee2287.webp 640w, images/blocks_base-800w.d0bf12f5.webp 800w, images/blocks_base-960w.7509dd0c.webp 960w, images/blocks_base.a853ea9d.webp 1200w" sizes="(max-width: 700px) 85.6vw, (max-width: 1100px) 42.3vw, min(28.9vw, 370px)"><img class="al" src="images/blocks_0.43f5bec6.webp" alt="" style="left: 15.417%; top: 33.37%; width: 5.083%; animation-delay: 0.30s" width="61" height="69" loading="lazy" decoding="async"><img class="al bar" src="images/blocks_1.0a810ee7.webp" alt="" style="left: 11.667%; top: 44.565%; width: 17.917%; animation-delay: 0.65s" width="215" height="71" loading="lazy" decoding="async"><img class="al bar" src="images/blocks_2.21aa725a.webp" alt="" style="left: 5.25%; top: 39.783%; width: 15.75%; animation-delay: 1.00s" width="189" height="115" loading="lazy" decoding="async"><img class="al bar" src="images/blocks_3.f48f628a.webp" alt="" style="left: 17.417%; top: 40.109%; width: 9.667%; animation-delay: 1.35s" width="116" height="82" loading="lazy" decoding="async"><img class="al" src="images/blocks_4.2695b18e.webp" alt="" style="left: 5.0%; top: 64.457%; width: 9.667%; animation-delay: 1.75s" width="116" height="58" loading="lazy" decoding="async"><img class="al" src="images/blocks_5.da406fad.webp" alt="" style="left: 37.667%; top: 38.696%; width: 10.833%; animation-delay: 2.15s" width="130" height="97" loading="lazy" decoding="async"><img class="al" src="images/blocks_6.bb9a8a3d.webp" alt="" style="left: 37.333%; top: 50.652%; width: 5.5%; animation-delay: 2.50s" width="66" height="74" loading="lazy" decoding="async"><img class="al" src="images/blocks_7.cc979281.webp" alt="" style="left: 38.333%; top: 59.674%; width: 3.5%; animation-delay: 2.85s" width="42" height="38" loading="lazy" decoding="async"><img class="al" src="images/blocks_8.4346632f.webp" alt="" style="left: 38.333%; top: 65.0%; width: 3.5%; animation-delay: 3.15s" width="42" height="39" loading="lazy" decoding="async"><img class="al bar" src="images/blocks_9.62f11125.webp" alt="" style="left: 71.167%; top: 42.5%; width: 3.75%; animation-delay: 3.50s" width="45" height="55" loading="lazy" decoding="async"><img class="al bar" src="images/blocks_10.e9e8b18e.webp" alt="" style="left: 74.25%; top: 40.109%; width: 3.583%; animation-delay: 3.75s" width="43" height="77" loading="lazy" decoding="async"><img class="al bar" src="images/blocks_11.334fefef.webp" alt="" style="left: 77.167%; top: 36.848%; width: 3.583%; animation-delay: 4.00s" width="43" height="107" loading="lazy" decoding="async"><img class="al" src="images/blocks_12.853c8dac.webp" alt="" style="left: 85.583%; top: 63.913%; width: 10.0%; animation-delay: 4.40s" width="120" height="63" loading="lazy" decoding="async"></div></div>
+<h4>Payload blocks</h4>
+<p>Updated page designs and blocks as the build came together.</p>
+</article>
+<article class="item">
+<div class="pic"><div class="stage" data-anim="review"><img class="ab" loading="lazy" decoding="async" src="images/review_base.a88ad82b.webp" alt="Cut-paper code review: a diff with added and removed lines, and branches merging" width="1200" height="920" srcset="images/review_base-640w.480ffb65.webp 640w, images/review_base-800w.d6b0d2a6.webp 800w, images/review_base-960w.78c1016f.webp 960w, images/review_base.a88ad82b.webp 1200w" sizes="(max-width: 700px) 85.6vw, (max-width: 1100px) 42.3vw, min(28.9vw, 370px)"><img class="al type" src="images/review_0.ade2f3e1.webp" alt="" style="left: 5.083%; top: 46.522%; width: 35.083%; animation-delay: 0.30s" width="421" height="39" loading="lazy" decoding="async"><img class="al type" src="images/review_1.039f978d.webp" alt="" style="left: 15.75%; top: 50.543%; width: 17.083%; animation-delay: 0.80s" width="205" height="25" loading="lazy" decoding="async"><img class="al type" src="images/review_2.34a16786.webp" alt="" style="left: 5.0%; top: 71.413%; width: 35.417%; animation-delay: 1.30s" width="425" height="48" loading="lazy" decoding="async"><img class="al" src="images/review_3.2238edc2.webp" alt="" style="left: 58.75%; top: 50.978%; width: 5.5%; animation-delay: 1.90s" width="66" height="53" loading="lazy" decoding="async"><img class="al" src="images/review_4.7e9c417e.webp" alt="" style="left: 74.917%; top: 39.022%; width: 5.083%; animation-delay: 2.30s" width="61" height="54" loading="lazy" decoding="async"><img class="al" src="images/review_5.6b823da5.webp" alt="" style="left: 74.917%; top: 50.978%; width: 5.5%; animation-delay: 2.60s" width="66" height="53" loading="lazy" decoding="async"><img class="al" src="images/review_6.987963a8.webp" alt="" style="left: 74.917%; top: 62.826%; width: 5.5%; animation-delay: 2.90s" width="66" height="53" loading="lazy" decoding="async"><img class="al" src="images/review_7.5e939b92.webp" alt="" style="left: 92.25%; top: 50.978%; width: 5.0%; animation-delay: 3.30s" width="60" height="53" loading="lazy" decoding="async"></div></div>
+<h4>Code reviews</h4>
+<p>Submitted pull requests on GitHub, and reviewed, approved and merged teammates' changes.</p>
+</article>
 </div>
-<ul class="did">
-<li class="sheet"><b>Payload blocks</b>Updated page designs and blocks as the build came together</li>
-<li class="sheet"><b>Code reviews</b>Submitted pull requests on GitHub, and reviewed, approved and merged teammates' changes</li>
-</ul>
 </div>
 </div>
 </section>
