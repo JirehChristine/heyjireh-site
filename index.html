@@ -102,13 +102,13 @@ a{color:#2c4a8e}a:hover{color:#1d3370}
 .work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
 .work2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px}
 .item img{display:block;width:100%;height:auto;aspect-ratio:900/690;object-fit:contain}
-.item h3{margin:10px 0 4px;font-weight:600;font-size:19px;color:#2c4a8e}
+.item h3,.item h4{margin:10px 0 4px;font-weight:600;font-size:19px;color:#2c4a8e}
 .item p{margin:0;font-size:15.5px;line-height:1.5}
-#contributions .item .pic{box-sizing:border-box;padding:16px;background:#fdfaf3 url(images/fibre.a56d2b74.webp) 0 0/512px 512px;border-radius:6px;box-shadow:0 1px 1px rgba(70,55,30,.1),5px 6px 0 -1px #e8dfcb,5px 6px 0 0 rgba(70,55,30,.08),0 14px 24px rgba(70,55,30,.1);transform:rotate(-.6deg)}
-#contributions .item h3{margin-top:18px}
+.item .pic{box-sizing:border-box;padding:16px;background:#fdfaf3 url(images/fibre.a56d2b74.webp) 0 0/512px 512px;border-radius:6px;box-shadow:0 1px 1px rgba(70,55,30,.1),5px 6px 0 -1px #e8dfcb,5px 6px 0 0 rgba(70,55,30,.08),0 14px 24px rgba(70,55,30,.1);transform:rotate(-.6deg)}
+.did-cards .item h4{margin-top:16px}
 .stage{position:relative}
 .item .stage img.ab{display:block;width:100%;height:auto;aspect-ratio:900/690;object-fit:contain;padding:0;background:none;box-shadow:none;transform:none}
-#contributions .item .pic img.ab{border-radius:0}
+.item .pic img.ab{border-radius:0}
 .item .stage img.al,.item .stage img.rib,.item .stage img.arrows{position:absolute;height:auto;aspect-ratio:auto;object-fit:fill;padding:0;background:none;box-shadow:none;border-radius:0}
 .item .stage img.arrows{left:0;top:0;width:100%;clip-path:circle(15% at 50% 50%)}
 .stage.go img.arrows{animation:fan 2.4s steps(8,end) .3s forwards}
@@ -125,9 +125,10 @@ a{color:#2c4a8e}a:hover{color:#1d3370}
 .stage.go img.rib{animation:flutter 5s steps(1,end) .3s 1 both}
 @keyframes flutter{0%{transform:rotate(0)}6%{transform:rotate(2deg) skewX(-2deg)}12%{transform:rotate(-1.8deg) skewX(2deg)}18%{transform:rotate(1.6deg) skewX(-1.5deg)}24%{transform:rotate(-1.5deg) skewX(1.5deg)}30%{transform:rotate(1.8deg) skewX(-2deg)}36%{transform:rotate(-1.6deg) skewX(1.5deg)}42%{transform:rotate(1.4deg) skewX(-1deg)}48%{transform:rotate(-1.4deg) skewX(1deg)}54%{transform:rotate(1.2deg) skewX(-1deg)}60%{transform:rotate(-1.1deg) skewX(1deg)}66%{transform:rotate(.9deg)}72%{transform:rotate(-.8deg)}78%{transform:rotate(.6deg)}84%{transform:rotate(-.4deg)}90%{transform:rotate(.2deg)}96%,100%{transform:none}}
 @media (prefers-reduced-motion: reduce){.stage img.al{opacity:1!important;animation:none!important}.item .stage img.arrows{clip-path:none;animation:none}.stage img.rib{animation:none}}
-#contributions .work4{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
-#contributions .item:nth-child(even) .pic{transform:rotate(.5deg)}
-@media (max-width: 620px){#contributions .work4{grid-template-columns:minmax(0,1fr)}}
+.work.did-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 28px;margin-top:14px}
+.did-cards + .did{margin-top:28px}
+.item:nth-child(even) .pic{transform:rotate(.5deg)}
+@media (max-width: 620px){.work.did-cards{grid-template-columns:minmax(0,1fr)}}
 .center{text-align:center;display:flex;flex-direction:column;align-items:center}
 .slide{max-width:none;margin:32px 0 0}
 .slide img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
@@ -339,12 +340,30 @@ a{color:#2c4a8e}a:hover{color:#1d3370}
 <h3>Why we rebuilt</h3>
 <p>The old site ran on WordPress and Divi. Years of plugins and custom code made it slow and hard to change, and the custom site we wanted didn't fit WordPress. We rebuilt it on Payload CMS, using AI to help with development.</p>
 <h3>What I did</h3>
+<div class="work work4 did-cards">
+<article class="item">
+<div class="pic"><div class="stage" data-anim="ia"><img class="ab" loading="lazy" decoding="async" src="images/ia_base.9a8393c3.webp" alt="Cut-paper diagram of a central hub linking out to four pages with dashed paths" width="1200" height="920" srcset="images/ia_base-640w.b3f6a57f.webp 640w, images/ia_base-800w.cc11f2d4.webp 800w, images/ia_base-960w.45a4f767.webp 960w, images/ia_base.9a8393c3.webp 1200w" sizes="(max-width: 700px) 86.3vw, (max-width: 1100px) 42.6vw, min(29.1vw, 373px)"><img class="arrows" src="images/ia_arrows.be7ea191.webp" alt="" width="1200" height="920" srcset="images/ia_arrows-640w.2e100523.webp 640w, images/ia_arrows-800w.59821469.webp 800w, images/ia_arrows-960w.56017943.webp 960w, images/ia_arrows.be7ea191.webp 1200w" sizes="(max-width: 700px) 86.3vw, (max-width: 1100px) 42.6vw, min(29.1vw, 373px)" loading="lazy" decoding="async"></div></div>
+<h4>Information architecture</h4>
+<p>Mapped paths from the homepage and pricing pages to trial sign-up and sales.</p>
+</article>
+<article class="item">
+<div class="pic"><div class="stage" data-anim="comp"><img class="ab" loading="lazy" decoding="async" src="images/comp_base.c1e9726d.webp" alt="Cut-paper profile cards, buttons, a star rating and a toggle" width="1200" height="920" srcset="images/comp_base-640w.bcba2177.webp 640w, images/comp_base-800w.0224ee4f.webp 800w, images/comp_base-960w.e7c81043.webp 960w, images/comp_base.c1e9726d.webp 1200w" sizes="(max-width: 700px) 86.2vw, (max-width: 1100px) 42.5vw, min(29.1vw, 372px)"><img class="al on" src="images/comp_0.4122f033.webp" alt="" style="left: 9.417%; top: 73.261%; width: 9.0%; animation-delay: 0.00s" width="108" height="108" loading="lazy" decoding="async"><img class="al" src="images/comp_1.8ca9f8bd.webp" alt="" style="left: 19.417%; top: 73.261%; width: 9.0%; animation-delay: 0.50s" width="108" height="107" loading="lazy" decoding="async"><img class="al" src="images/comp_2.fc2a17ac.webp" alt="" style="left: 29.5%; top: 73.261%; width: 9.0%; animation-delay: 1.00s" width="108" height="108" loading="lazy" decoding="async"><img class="al" src="images/comp_3.5a66c0e0.webp" alt="" style="left: 39.5%; top: 73.261%; width: 8.917%; animation-delay: 1.50s" width="107" height="108" loading="lazy" decoding="async"><img class="al" src="images/comp_4.4dfadc13.webp" alt="" style="left: 49.5%; top: 73.152%; width: 9.083%; animation-delay: 2.00s" width="109" height="109" loading="lazy" decoding="async"></div></div>
+<h4>Component library</h4>
+<p>Reusable cards, buttons, calls to action, filters and sections in Figma.</p>
+</article>
+<article class="item">
+<div class="pic"><div class="stage" data-anim="price"><img class="ab" loading="lazy" decoding="async" src="images/price_base.0754fee9.webp" alt="Cut-paper pricing page with four plan cards, the middle one highlighted" width="1200" height="920" srcset="images/price_base-640w.baceae11.webp 640w, images/price_base-800w.277466cc.webp 800w, images/price_base-960w.718a2e3e.webp 960w, images/price_base.0754fee9.webp 1200w" sizes="(max-width: 700px) 86.3vw, (max-width: 1100px) 42.6vw, min(29.1vw, 373px)"><img class="al" src="images/price_0.5afa3b2f.webp" alt="" style="left: 31.0%; top: 56.304%; width: 3.833%; animation-delay: 0.40s" width="46" height="38" loading="lazy" decoding="async"><img class="al" src="images/price_1.0a829aef.webp" alt="" style="left: 31.0%; top: 62.717%; width: 3.75%; animation-delay: 0.90s" width="45" height="38" loading="lazy" decoding="async"><img class="al" src="images/price_2.d8debdac.webp" alt="" style="left: 31.0%; top: 69.022%; width: 3.833%; animation-delay: 1.40s" width="46" height="38" loading="lazy" decoding="async"><img class="al" src="images/price_3.b07598c1.webp" alt="" style="left: 31.0%; top: 75.435%; width: 3.917%; animation-delay: 1.90s" width="47" height="38" loading="lazy" decoding="async"></div></div>
+<h4>Page design and build</h4>
+<p>Designed and built partner pricing, success stories and the request-a-demo hub in Figma and Payload (<a href="#samples">examples below</a>).</p>
+</article>
+<article class="item">
+<div class="pic"><div class="stage" data-anim="qa"><img class="ab" loading="lazy" decoding="async" src="images/qa_base.2c4ee0fc.webp" alt="Cut-paper QA scene: a checklist on a clipboard, an approval badge, a magnifying glass, and a form with a confirm button" width="1200" height="920" srcset="images/qa_base-640w.a30ee39b.webp 640w, images/qa_base-800w.7564a54a.webp 800w, images/qa_base-960w.dbd99386.webp 960w, images/qa_base.2c4ee0fc.webp 1200w" sizes="(max-width: 700px) 86.2vw, (max-width: 1100px) 42.5vw, min(29.1vw, 372px)"><img class="al" src="images/qa_0.2c33431c.webp" alt="" style="left: 14.417%; top: 38.804%; width: 5.25%; animation-delay: 0.40s" width="63" height="54" loading="lazy" decoding="async"><img class="al" src="images/qa_1.a0b7388b.webp" alt="" style="left: 14.417%; top: 47.935%; width: 5.25%; animation-delay: 0.90s" width="63" height="55" loading="lazy" decoding="async"><img class="al" src="images/qa_2.e6aed7d6.webp" alt="" style="left: 14.417%; top: 57.065%; width: 5.25%; animation-delay: 1.40s" width="63" height="55" loading="lazy" decoding="async"><img class="al" src="images/qa_3.dec4b2c9.webp" alt="" style="left: 14.417%; top: 66.196%; width: 5.25%; animation-delay: 1.90s" width="63" height="55" loading="lazy" decoding="async"><img class="al" src="images/qa_4.9b2355a3.webp" alt="" style="left: 39.167%; top: 66.196%; width: 8.25%; animation-delay: 2.40s" width="99" height="79" loading="lazy" decoding="async"><img class="al" src="images/qa_5.dd5b54d7.webp" alt="" style="left: 80.667%; top: 72.5%; width: 3.917%; animation-delay: 2.90s" width="47" height="38" loading="lazy" decoding="async"></div></div>
+<h4>QA process</h4>
+<p>Set up and led QA. Tested layouts, templates, blocks, forms and lead tracking before and after launch.</p>
+</article>
+</div>
 <ul class="did">
-<li class="sheet"><b>QA process</b>Set it up and tested layouts, templates, blocks, forms and lead tracking before and after launch</li>
-<li class="sheet"><b>High-traffic pages</b>Designed and built partner pricing, success stories and the request-a-demo hub (<a href="#samples">examples below</a>)</li>
 <li class="sheet"><b>Payload blocks</b>Updated page designs and blocks as the build came together</li>
-<li class="sheet"><b>Figma library</b>Reusable cards, buttons, filters and sections</li>
-<li class="sheet"><b>User flows</b>Mapped how people move from the homepage to the rest of the site</li>
 <li class="sheet"><b>Code reviews</b>Submitted pull requests on GitHub, and reviewed, approved and merged teammates' changes</li>
 </ul>
 </div>
@@ -369,32 +388,6 @@ a{color:#2c4a8e}a:hover{color:#1d3370}
 <button type="button" class="sample" data-w="6" aria-label="View full design: Component library: cards and elements"><div class="frame"><div class="shot"><img loading="lazy" decoding="async" src="images/cards2_thumb.465c72cb.webp" alt="Figma artboards of reusable components: story, partner and content library cards, pricing cards, calls to action, filter pills, review stats, and sections such as a partner block, tabs, FAQs, a prefooter and footer" width="900" height="675" srcset="images/cards2_thumb-640w.19be69ea.webp 640w, images/cards2_thumb.465c72cb.webp 900w" sizes="(max-width: 700px) 88.3vw, (max-width: 1100px) 43.6vw, min(25.5vw, 327px)"></div><img class="zoom" src="images/zoomicon2.8d160cbb.webp" alt="" aria-hidden="true" width="160" height="160" loading="lazy" decoding="async"></div><h4>Component library: cards and elements</h4><p class="meta">Vendasta · Figma components</p></button>
 </div>
 </section>
-
-<section id="contributions" class="sec">
-<h2 class="h">Some of my contributions</h2><div class="work work4">
-<article class="item">
-<div class="pic"><div class="stage" data-anim="ia"><img class="ab" loading="lazy" decoding="async" src="images/ia_base.9a8393c3.webp" alt="Cut-paper diagram of a central hub linking out to four pages with dashed paths" width="1200" height="920" srcset="images/ia_base-640w.b3f6a57f.webp 640w, images/ia_base-800w.cc11f2d4.webp 800w, images/ia_base-960w.45a4f767.webp 960w, images/ia_base.9a8393c3.webp 1200w" sizes="(max-width: 700px) 86.3vw, (max-width: 1100px) 41.8vw, min(39.4vw, 504px)"><img class="arrows" src="images/ia_arrows.be7ea191.webp" alt="" width="1200" height="920" srcset="images/ia_arrows-640w.2e100523.webp 640w, images/ia_arrows-800w.59821469.webp 800w, images/ia_arrows-960w.56017943.webp 960w, images/ia_arrows.be7ea191.webp 1200w" sizes="(max-width: 700px) 86.3vw, (max-width: 1100px) 41.8vw, min(39.4vw, 504px)" loading="lazy" decoding="async"></div></div>
-<h3>Information architecture</h3>
-<p>Homepage and pricing page paths to trial signup and sales.</p>
-</article>
-<article class="item">
-<div class="pic"><div class="stage" data-anim="comp"><img class="ab" loading="lazy" decoding="async" src="images/comp_base.c1e9726d.webp" alt="Cut-paper profile cards, buttons, a star rating and a toggle" width="1200" height="920" srcset="images/comp_base-640w.bcba2177.webp 640w, images/comp_base-800w.0224ee4f.webp 800w, images/comp_base-960w.e7c81043.webp 960w, images/comp_base.c1e9726d.webp 1200w" sizes="(max-width: 700px) 86.2vw, (max-width: 1100px) 41.8vw, min(39.3vw, 503px)"><img class="al on" src="images/comp_0.4122f033.webp" alt="" style="left: 9.417%; top: 73.261%; width: 9.0%; animation-delay: 0.00s" width="108" height="108" loading="lazy" decoding="async"><img class="al" src="images/comp_1.8ca9f8bd.webp" alt="" style="left: 19.417%; top: 73.261%; width: 9.0%; animation-delay: 0.50s" width="108" height="107" loading="lazy" decoding="async"><img class="al" src="images/comp_2.fc2a17ac.webp" alt="" style="left: 29.5%; top: 73.261%; width: 9.0%; animation-delay: 1.00s" width="108" height="108" loading="lazy" decoding="async"><img class="al" src="images/comp_3.5a66c0e0.webp" alt="" style="left: 39.5%; top: 73.261%; width: 8.917%; animation-delay: 1.50s" width="107" height="108" loading="lazy" decoding="async"><img class="al" src="images/comp_4.4dfadc13.webp" alt="" style="left: 49.5%; top: 73.152%; width: 9.083%; animation-delay: 2.00s" width="109" height="109" loading="lazy" decoding="async"></div></div>
-<h3>Component library</h3>
-<p>Reusable cards, calls to action, filters and sections in Figma.</p>
-</article>
-<article class="item">
-<div class="pic"><div class="stage" data-anim="price"><img class="ab" loading="lazy" decoding="async" src="images/price_base.0754fee9.webp" alt="Cut-paper pricing page with four plan cards, the middle one highlighted" width="1200" height="920" srcset="images/price_base-640w.baceae11.webp 640w, images/price_base-800w.277466cc.webp 800w, images/price_base-960w.718a2e3e.webp 960w, images/price_base.0754fee9.webp 1200w" sizes="(max-width: 700px) 86.3vw, (max-width: 1100px) 41.8vw, min(39.4vw, 504px)"><img class="al" src="images/price_0.5afa3b2f.webp" alt="" style="left: 31.0%; top: 56.304%; width: 3.833%; animation-delay: 0.40s" width="46" height="38" loading="lazy" decoding="async"><img class="al" src="images/price_1.0a829aef.webp" alt="" style="left: 31.0%; top: 62.717%; width: 3.75%; animation-delay: 0.90s" width="45" height="38" loading="lazy" decoding="async"><img class="al" src="images/price_2.d8debdac.webp" alt="" style="left: 31.0%; top: 69.022%; width: 3.833%; animation-delay: 1.40s" width="46" height="38" loading="lazy" decoding="async"><img class="al" src="images/price_3.b07598c1.webp" alt="" style="left: 31.0%; top: 75.435%; width: 3.917%; animation-delay: 1.90s" width="47" height="38" loading="lazy" decoding="async"></div></div>
-<h3>Page design &amp; build</h3>
-<p>Designed and built layouts for key pages, including the partner pricing page, in Figma and Payload.</p>
-</article>
-<article class="item">
-<div class="pic"><div class="stage" data-anim="qa"><img class="ab" loading="lazy" decoding="async" src="images/qa_base.2c4ee0fc.webp" alt="Cut-paper QA scene: a checklist on a clipboard, an approval badge, a magnifying glass, and a form with a confirm button" width="1200" height="920" srcset="images/qa_base-640w.a30ee39b.webp 640w, images/qa_base-800w.7564a54a.webp 800w, images/qa_base-960w.dbd99386.webp 960w, images/qa_base.2c4ee0fc.webp 1200w" sizes="(max-width: 700px) 86.2vw, (max-width: 1100px) 41.8vw, min(39.3vw, 503px)"><img class="al" src="images/qa_0.2c33431c.webp" alt="" style="left: 14.417%; top: 38.804%; width: 5.25%; animation-delay: 0.40s" width="63" height="54" loading="lazy" decoding="async"><img class="al" src="images/qa_1.a0b7388b.webp" alt="" style="left: 14.417%; top: 47.935%; width: 5.25%; animation-delay: 0.90s" width="63" height="55" loading="lazy" decoding="async"><img class="al" src="images/qa_2.e6aed7d6.webp" alt="" style="left: 14.417%; top: 57.065%; width: 5.25%; animation-delay: 1.40s" width="63" height="55" loading="lazy" decoding="async"><img class="al" src="images/qa_3.dec4b2c9.webp" alt="" style="left: 14.417%; top: 66.196%; width: 5.25%; animation-delay: 1.90s" width="63" height="55" loading="lazy" decoding="async"><img class="al" src="images/qa_4.9b2355a3.webp" alt="" style="left: 39.167%; top: 66.196%; width: 8.25%; animation-delay: 2.40s" width="99" height="79" loading="lazy" decoding="async"><img class="al" src="images/qa_5.dd5b54d7.webp" alt="" style="left: 80.667%; top: 72.5%; width: 3.917%; animation-delay: 2.90s" width="47" height="38" loading="lazy" decoding="async"></div></div>
-<h3>QA</h3>
-<p>Led the QA process and updated templates, pages and blocks. Tested forms, lead tracking and more before and after launch.</p>
-</article>
-</div>
-</section>
-
 <section class="sec" aria-labelledby="more-h">
 <div>
 <h2 id="more-h" class="h" style="font-size: clamp(28px, 3vw, 34px); line-height: 1.2; text-align: center">More projects</h2>
